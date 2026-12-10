@@ -1,0 +1,9 @@
+project: savantenvs/ros2_control
+target: transmission_loaders_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transmission_loaders_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/transmission_loaders_fuzzer
+    libfuzzer: true
+    timeout: 5
