@@ -1,0 +1,8 @@
+
+  <robot name="minimal_robot">
+    <ros2_control name="default" type="system">
+      <hardware>
+        <plugin>mock_components/GenericSystem</plugin>
+      </hardware>
+    </ros2_control>
+  </robot>

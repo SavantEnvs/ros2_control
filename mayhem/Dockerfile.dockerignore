@@ -1,0 +1,5 @@
+# Keep .git (the image needs the full history). Prune local build output only.
+mayhem/build/
+ctrf-report.json
+/*_fuzzer
+/*_fuzzer-standalone
